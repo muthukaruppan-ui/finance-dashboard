@@ -1,0 +1,13 @@
+Date,Category,Type,Amount
+2025-01-01,Salary,Income,50000
+2025-01-05,Food,Expense,3000
+2025-01-10,Rent,Expense,10000
+2025-01-15,Freelance,Income,8000
+2025-02-01,Salary,Income,50000
+2025-02-07,Shopping,Expense,5000
+2025-02-10,Electricity,Expense,2000
+2025-02-15,Freelance,Income,6000
+2025-03-01,Salary,Income,50000
+2025-03-08,Travel,Expense,4000
+2025-03-12,Food,Expense,3500
+2025-03-18,Bonus,Income,10000
